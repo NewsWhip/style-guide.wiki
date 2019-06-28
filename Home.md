@@ -1,1 +1,2 @@
-Welcome to the style-guide wiki!
+- Serving a project locally on same WiFi network
+  - [Serve project from localhost with IP:port](https://github.com/NewsWhip/NewsWhip/wiki/Serving-a-project-locally-on-same-WiFi-network)
